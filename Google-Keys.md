@@ -1,4 +1,3 @@
-# Google Keys
 To use StoreLocator 3 you'll need a Google Account and register some API keys.
 The Google Maps API is used by StoreLocator to provide suggestions while typing into the search field and to obtain the geo coordinates for your stores.
 
