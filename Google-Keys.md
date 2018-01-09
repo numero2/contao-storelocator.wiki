@@ -29,4 +29,4 @@ The following steps are needed to enable all API´s StoreLocator needs in order 
 2. In the search field enter the term `Google Places API Web Service`
 3. Click on the first result
 4. In the upper bar click on the button labeled `ENABLE`
-5. Repeat steps 1-4 for the terms `Google Maps JavaScript API`, `Google Maps Embed API` and `Google Static Maps API`
+5. Repeat steps 1-4 for the terms `Google Maps JavaScript API`, `Google Maps Embed API`, `Google Maps Geocoding API` and `Google Static Maps API`
