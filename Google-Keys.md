@@ -30,3 +30,9 @@ The following steps are needed to enable all API´s StoreLocator needs in order 
 3. Click on the first result
 4. In the upper bar click on the button labeled `ENABLE`
 5. Repeat steps 1-4 for the terms `Google Maps JavaScript API`, `Google Maps Embed API`, `Google Maps Geocoding API` and `Google Static Maps API`
+
+## Allow unsigned usage of Static Map API
+1. On the left side click onto `Dashboard`
+2. In the listing of active API's click on the entry `Maps Static API`
+3. Choose the tab labeled `URL signing secret`
+4. Click on the button `Allow unsigned usage` and confirm the upcoming dialogue
