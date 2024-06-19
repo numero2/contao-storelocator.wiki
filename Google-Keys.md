@@ -2,7 +2,7 @@ To use StoreLocator 3 you'll need a Google Account and register some API keys.
 The Google Maps API is used by StoreLocator to provide suggestions while typing into the search field and to obtain the geo coordinates for your stores.
 
 ## Create a project
-1. Navigate to the [Google API Console](https://console.developers.google.com)
+1. Navigate to the [Google API Console](https://console.cloud.google.com)
 2. In the upper bar click on `Project` and choose `Create project`
 3. The `Project name` is not relevant, you can name it however you want
 4. Agree to the Terms of Service and click `Create`
